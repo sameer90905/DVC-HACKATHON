@@ -1,13 +1,22 @@
-# Hackathon Brain
+# DVC Hackathon Brain
 
-This folder stores durable, project-agnostic context for the DVC hackathon workflow. It is not a substitute for the official event brief or judging rubric.
+Read these files first:
+1. `VIBE_TRIBE_CHALLENGE.md` — source-grounded requirements and unresolved questions.
+2. `VIBE_TRIBE_ARCHITECTURE.md` — proposed architecture, explicitly distinguished from organizer mandates.
+3. `VIBE_TRIBE_IMPLEMENTATION_PLAN.md` — prioritized execution plan.
+4. `VIBE_TRIBE_ACCEPTANCE_TESTS.md` — mandatory eligibility and judge test checklist.
+5. `OWNERSHIP_AND_RULES_WARNING.md` — important ownership/sign-off terms.
 
-## How to use
-- Read `HACKATHON_CONTEXT.md` and `EXECUTION_PLAYBOOK.md` when the event topic is announced.
-- Update `DECISION_LOG.md` when a significant decision is made.
-- Keep `TASK_BOARD.md` current during implementation.
-- Record verified event facts in `HACKATHON_CONTEXT.md`; label assumptions clearly.
-- Do not store API keys, passwords, personal data, or other secrets here.
+General workflow files:
+- `HACKATHON_CONTEXT.md`
+- `EXECUTION_PLAYBOOK.md`
+- `DECISION_LOG.md`
+- `TASK_BOARD.md`
+- `QUALITY_GATES.md`
 
-## Scope
-This brain belongs only to the DVC hackathon preparation. It must not mix in PixelForge, HUXEY/HVI, Prompt Enhancer, or other side projects unless the organizers explicitly make one relevant.
+## Source-of-truth rules
+- The supplied Vibe Tribe PDF is the source of truth for challenge requirements.
+- Mark organizer facts as confirmed; mark technical recommendations as proposals.
+- Do not invent event deadlines, API schemas, credentials, judge accounts, or hosting setup details.
+- Keep Vibe Tribe separate from PixelForge, HUXEY/HVI, Prompt Enhancer, and other side projects.
+- Never store passwords, API keys, or private participant information in brain files.
